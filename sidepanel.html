@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Reading Capture</title>
+    <link rel="stylesheet" href="sidepanel.css">
+  </head>
+  <body>
+    <main class="panel">
+      <header class="topbar">
+        <div>
+          <h1>Reading Capture</h1>
+          <p class="subtitle">Collect notes and snippets for this page.</p>
+        </div>
+      </header>
+
+      <section class="section">
+        <div class="field">
+          <label for="pageTitle">Title</label>
+          <input id="pageTitle" type="text" readonly>
+        </div>
+
+        <div class="field">
+          <label for="pageUrl">URL</label>
+          <input id="pageUrl" type="text" readonly>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="topic">Topic</label>
+            <input id="topic" type="text" placeholder="Optional topic">
+          </div>
+
+          <div class="field status-field">
+            <label for="status">Status</label>
+            <select id="status">
+              <option value="later">later</option>
+              <option value="track">track</option>
+              <option value="done">done</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="savedNote">Collected Notes</label>
+          <div id="savedNote" class="saved-note"></div>
+        </div>
+
+        <div class="field">
+          <label for="note">Add Note</label>
+          <textarea id="note" rows="4" placeholder="Write the next note for this page"></textarea>
+        </div>
+
+        <div class="snippets-header">
+          <h2>Selected Texts</h2>
+        </div>
+        <div id="snippetsList" class="snippets"></div>
+
+        <button id="saveButton" class="primary" type="button">Save</button>
+        <p id="message" class="message" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="section">
+        <div class="list-header">
+          <h2>Saved Items</h2>
+          <div class="actions">
+            <button id="exportButton" class="secondary" type="button">Export CSV</button>
+            <button id="exportExcelButton" class="secondary" type="button">Export Excel</button>
+            <button id="clearButton" class="danger" type="button">Clear All</button>
+          </div>
+        </div>
+        <div id="itemsList" class="items"></div>
+      </section>
+    </main>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
