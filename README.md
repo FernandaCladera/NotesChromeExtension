@@ -15,9 +15,9 @@ After loading or reloading the extension, refresh any already-open test page bef
 
 ## Features
 
-1. Add your own notes from your reading.
+1. Add your own notes while reading.
    ![Dashboard](images/demo2.png)
-2. Add notes from the reading website.  
+2. Import notes directly from reading website.  
     ![Dashboard](images/demo3.png)
-3. Save and export your notes in Excel or CSV file.
+3. Save and export your notes as an Excel or CSV file.
    ![Dashboard](images/demo4.png)
